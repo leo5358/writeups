@@ -131,7 +131,8 @@ def solve():
 if __name__ == "__main__":
     solve()
 ```
-![Picture]()
+<img width="940" height="495" alt="SS2026-01-15_19-00-28" src="https://github.com/user-attachments/assets/95270926-c5d8-4293-bfe3-d0d7e34f77cf" />
+
 
 ##### Exploit Strategy
 1. 時間同步
